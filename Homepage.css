@@ -1,0 +1,134 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f8f8; /* Light background color */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; /* Full height for centering */
+}
+
+.header-holder {
+    text-align: center; /* Center header text */
+}
+
+.header-image {
+    width: 1000px; /* Adjust depending on your image size */
+    margin-bottom: 30px;
+}
+
+h1, h2 {
+    margin: 0; /* Remove default margin */
+}
+
+h1 {
+    font-size: 2.5em; /* Heading size */
+    color: #af4c4c; /* Heading color */
+}
+
+h2 {
+    font-size: 1.5em; /* Subheading size */
+    color: #333; /* Subheading color */
+}
+
+.content {
+    text-align: center; /* Center content */
+    background-color: white; /* White background for content */
+    padding: 20px; /* Padding around content */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+h3 {
+    margin-bottom: 20px; /* Space below heading */
+}
+
+.table {
+    width: 80%; /* Table width */
+    margin: 20px auto; /* Center the table */
+    border-collapse: collapse; /* Merge table borders */
+}
+
+.table th, .table td {
+    border: 1px solid #ddd; /* Border for table cells */
+    padding: 12px; /* Cell padding */
+    text-align: center; /* Center text */
+}
+
+.table th {
+    background-color: #af4c4c; /* Header background color */
+    color: white; /* Header text color */
+}
+
+.table tr:nth-child(even) {
+    background-color: #f2f2f2; /* Zebra striping for rows */
+}
+
+.table tr:hover {
+    background-color: #ddd; /* Highlight row on hover */
+}
+
+.actions {
+    text-align: center; /* Center actions */
+    margin-top: 20px; /* Space above actions */
+}
+
+.actions a {
+    color: #af4c4c; /* Link color */
+    text-decoration: none; /* Remove underline */
+    font-weight: bold; /* Bold text */
+}
+
+.actions a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+.password-container {
+    display: flex;
+    align-items: center;
+}
+
+.toggle-button {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px; /* Add some spacing above the nav bar */
+    margin-bottom: 20px; /* Add margin below the nav bar */
+}
+
+.nav-button {
+    background-color: #4CAF50; /* Green background */
+    border: none;
+    color: white; /* White text */
+    padding: 10px 20px; /* Some padding */
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 0 10px; /* Margin between buttons */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+.nav-button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+.success-message {
+    color: green;
+}
+
+.error-message {
+    color: red;
+}
+
+.date-time {
+    text-align: center;
+    color: rgba(0, 0, 0, 0.6); /* Low-opacity black */
+    font-size: 14px;
+    margin-top: 10px;
+}

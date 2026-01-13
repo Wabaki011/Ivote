@@ -1,0 +1,170 @@
+/* General styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8f8f8; /* Light background color */
+}
+
+/* Header styling */
+.header-holder {
+    text-align: center; /* Center header text */
+}
+
+.header-image {
+    width: 1000px; /* Adjust depending on your image size */
+    margin-bottom: 30px;
+}
+
+/* Navigation bar styling */
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.nav-button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    background-color: #9f4f4f; /* Updated button color */
+    color: white; /* Text color */
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #8a4444; /* Darker button color on hover */
+}
+
+/* Main title styling */
+.main-title {
+    text-align: center;
+    color: #af4c4c;
+}
+
+/* Tabs styling */
+.tabs {
+    display: flex;
+    cursor: pointer;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #af4c4c;
+}
+
+.tab {
+    padding: 10px 20px;
+    background-color: #f8f8f8;
+    margin-right: 5px;
+    border: 1px solid transparent; /* Add border for visual consistency */
+    border-bottom: none; /* Remove bottom border for active tab */
+}
+
+.tab.active {
+    background-color: white;
+    font-weight: bold;
+    border-color: #af4c4c; /* Border color for active tab */
+}
+
+.tab-content {
+    display: none;
+    padding: 20px;
+    border: 1px solid #ddd;
+    background-color: white;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Table styling */
+.table {
+    width: 100%;
+    border-collapse: collapse; /* Merge table borders */
+    margin-top: 20px; /* Space above the table */
+}
+
+.table th, .table td {
+    border: 1px solid #ddd; /* Border for table cells */
+    padding: 12px; /* Cell padding */
+    text-align: left; /* Align text to the left */
+}
+
+.table th {
+    background-color: #af4c4c; /* Header background color */
+    color: white; /* Header text color */
+}
+
+.table tr:hover {
+    background-color: #f2f2f2; /* Highlight row on hover */
+}
+
+/* Actions styling */
+.actions a {
+    margin-right: 10px;
+    color: #af4c4c; /* Link color */
+    text-decoration: none; /* Remove underline */
+}
+
+.actions a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+/* Add candidate button */
+.add-button {
+    display: inline-block;
+    margin-top: 10px; /* Space above button */
+    padding: 10px 20px;
+    background-color: #9f4f4f; /* Button color */
+    color: white; /* Ensure text is visible */
+    border-radius: 5px; /* Rounded corners */
+    text-decoration: none; /* Remove underline */
+    font-weight: bold; /* Make the text bold */
+    font-size: 16px; /* Increase font size for visibility */
+    transition: background-color 0.3s; /* Add transition for hover effect */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Add shadow for depth */
+}
+
+.add-button:hover {
+    background-color: #8a4444; /* Darker button color on hover */
+}
+
+/* Additional styles for contrast */
+body {
+    background-color: #f8f8f8; /* Keep the light background */
+}
+ 
+.header-holder {
+    background-color: #f4f4f4; /* Light background for header */
+}
+
+.table th {
+    background-color: #af4c4c; /* Header background color */
+    color: white; /* Header text color */
+}
+
+.table tr:hover {
+    background-color: #f2f2f2; /* Highlight row on hover */
+}
+
+
+.submit-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #9f4f4f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #8a4444;
+}
+
+.date-time {
+    text-align: center;
+    color: rgba(0, 0, 0, 0.6); /* Low-opacity black */
+    font-size: 14px;
+    margin-top: 10px;
+}

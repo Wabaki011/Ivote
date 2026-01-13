@@ -1,0 +1,131 @@
+body {
+    overflow: hidden;
+    margin: 0; /* Reset default margin */
+}
+
+.logo1 {
+    height: 10vw; /* Adjusted size for better proportion */
+    width: 10vw; /* Maintain aspect ratio */
+    margin-left: 23.9%;
+    position: absolute;
+}
+
+.name {
+    height: auto; /* Allow height to adjust */
+    width: 50vw; /* Width for responsiveness */
+    margin-left: 25.5%;
+    padding-top: 0.5rem; /* Reduced padding to move the text upwards */
+    font-size: 2.5vw; /* Adjust font size for readability */
+}
+
+.text1 {
+    font-family: 'Lucida Sans', sans-serif;
+    font-size: 2vw; /* Responsive font size */
+    text-align: center;
+    margin-top: -5px; /* Adjusted to move text upwards */
+}
+
+.centerbox {
+    border: solid 1px black; /* Combined border styling */
+    border-radius: 0.313rem;
+    height: auto; /* Allow height to adjust */
+    width: 80%; /* Use percentage */
+    max-width: 400px; /* Set a max width */
+    position: absolute;
+    left: 50%; /* Centering */
+    transform: translateX(-50%); /* Centering */
+    padding: 1rem; /* Padding for better spacing */
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Form container with two columns */
+.form-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px; /* Increased gap between columns */
+}
+
+.left-column, .right-column {
+    width: 48%;
+}
+
+/* Form group styles */
+.form-group {
+    margin-bottom: 25px; /* Increased spacing between each input field */
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px; /* Add space between label and input */
+    display: block;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px; /* Increased padding inside input fields */
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.submit {
+    text-align: center;
+    margin-top: 30px; /* Increased space above the submit button */
+}
+
+input[type="submit"] {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 40px;
+    width: 120px; /* Set width */
+    background-color: #af4c4c; /* Original background color */
+    color: white;
+    border: none;
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(66, 44, 44, 0.1); /* Subtle shadow */
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+    display: block; /* Centering */
+}
+
+input[type="submit"]:hover {
+    background-color: #992929; /* Darker red when hovered */
+    box-shadow: 0 6px 10px rgba(66, 44, 44, 0.2); /* Increased shadow on hover */
+    transform: translateY(-2px); /* Slight lift when hovered */
+}
+
+input[type="submit"]:active {
+    background-color: #7f2222; /* Even darker when clicked */
+    box-shadow: 0 4px 6px rgba(66, 44, 44, 0.3); /* Deeper shadow when clicked */
+    transform: translateY(1px); /* Press-down effect */
+}
+
+input:placeholder-shown {
+    opacity: 0.5;
+}
+
+input:not(:placeholder-shown) {
+    opacity: 1;
+    background-color: #f5f5f5;
+}
+
+.registration-link {
+    margin-top: 20px; /* Space between form and the link */
+    margin-left: 50px;
+}
+
+.registration-link a {
+    color: #af4c4c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.registration-link a:hover {
+    text-decoration: underline;
+}
+
+.error-message {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 10px;
+}

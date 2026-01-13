@@ -1,0 +1,158 @@
+        /* Base styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        /* Header-holder styling */
+        .header-holder {
+            width: 100%;
+            height: 200px;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            padding: 10px 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .header-holder img {
+            width: auto;
+            height: 100%;
+            max-width: 90%;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Back button styling */
+        .back-btn-container {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        .back-btn {
+            background-color: #8b0000;
+            color: white;
+            padding: 10px 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 50%;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .back-btn:hover {
+            background-color: #a52a2a;
+            transform: scale(1.1);
+        }
+
+        /* Tooltip (text that appears on hover) */
+        .back-btn-container:hover .back-text {
+            display: inline-block;
+            animation: fadeIn 0.5s ease-out; /* Add fade-in animation */
+        }
+
+        .back-text {
+            margin-left: 10px;
+            background-color: #8b0000;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 16px;
+            display: none;
+            white-space: nowrap;
+        }
+
+        /* Fade-in animation for the text */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateX(-10px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Profile content layout */
+        .profile-content {
+            display: flex;
+            align-items: flex-start;
+            text-align: left;
+            margin-top: 30px;
+            padding: 20px;
+            width: 90%;
+            max-width: 1000px;
+            gap: 20px;
+        }
+
+        /* Profile image and info */
+        .profile-image-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .profile-image {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            background-color: #ccc;
+        }
+        
+        /* Profile info styling */
+        .profile-info {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 1.2em;
+            color: #4a2b2b;
+        }
+        .profile-info h1 {
+            font-size: 1.6em;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .profile-info p {
+            font-size: 1em;
+            color: #555;
+        }
+
+        /* Personal details section (rectangular box) */
+        .personal-details {
+            display: flex;
+            flex-direction: column;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 600px; /* Increased width for rectangular shape */
+        }
+        .personal-details h2 {
+            font-size: 1.5em;
+            color: #4a2b2b;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .personal-details p {
+            font-size: 30px; /* Font size set to 30px */
+            color: #333;
+            margin-bottom: 8px;
+            line-height: 1.5; /* Adjust line height for readability */
+        }

@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f8f8; /* Light background color /
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; / Full height for centering */
+    }
+    
+    .centerbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white; /* Background for the form area /
+    padding: 40px; / Increased padding for better spacing /
+    border-radius: 8px; / Rounded corners /
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); / Subtle shadow /
+    width: 300px; / Fixed width for consistency */
+    }
+    
+    h1 {
+    font-size: 2.5em; /* Heading size /
+    color: #af4c4c; / Heading color /
+    margin: 20px 0; / Space around the heading /
+    text-align: center; / Center the heading */
+    }
+    
+    .error-message {
+    color: red; /* Error message color /
+    margin-bottom: 20px; / Space below error message */
+    }
+    
+    .username {
+        margin: 10px 0; /* Space above and below labels */
+        font-weight: bold; /* Make labels bold */
+    }
+    
+    .add-student-form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch; /* Stretch to fill the container */
+    }
+    
+    .add-student-form input {
+    width: 100%; /* Full width inputs /
+    padding: 10px; / Input padding /
+    margin: 10px 0; / Space between inputs /
+    border: 1px solid #ddd; / Input border /
+    border-radius: 4px; / Rounded corners */
+    }
+   
+    
+    /* Added class for the candidates form */
+    .add-candidates-form {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch; /* Stretch to fill the container */
+    }
+    
+    .add-candidates-form input {
+        width: 100%; /* Full width inputs */
+        padding: 10px; /* Input padding */
+        margin: 10px 0; /* Space between inputs */
+        border: 1px solid #ddd; /* Input border */
+        border-radius: 4px; /* Rounded corners */
+        box-sizing: border-box; /* Include padding and border in element's total width and height */
+    }
+    
+    .submit-button {
+    padding: 10px 20px; /* Button padding /
+    background-color: #af4c4c; / Button background color /
+    color: white; / Button text color /
+    border: none; / Remove border /
+    border-radius: 4px; / Rounded corners /
+    cursor: pointer; / Pointer on hover /
+    font-weight: bold; / Bold text /
+    margin-top: 15px; / Space above button */
+    }
+    
+    .submit-button:hover {
+    background-color: #9e3e3e; /* Darker on hover */
+    }
+    
+    .back-link {
+    margin-top: 15px; /* Space above the back link */
+    }
+    
+    .back-link a {
+    color: #af4c4c; /* Link color /
+    text-decoration: none; / Remove underline /
+    font-weight: bold; / Bold text */
+    }
+    
+    .back-link a:hover {
+    text-decoration: underline; /* Underline on hover */
+    }
